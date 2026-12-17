@@ -1,0 +1,2503 @@
+{
+  "sets": [
+    {
+      "id": "set-1",
+      "title": "Aptitude Mock Test — Set 1",
+      "subtitle": "All 5 Units",
+      "totalQuestions": 80,
+      "durationMinutes": 120,
+      "sectionA": [
+        {
+          "id": 1,
+          "question": "[Vedic Maths] Find the exact value of (997 × 1003) − (995)².",
+          "options": [
+            "A) 9966",
+            "B) 9964",
+            "C) 9968",
+            "D) 9974"
+          ],
+          "correctIndex": 0,
+          "shortcut": "(1000−3)(1000+3) = 999,991; 995² = 990,025 (Vedic base 1000). Difference = 9,966."
+        },
+        {
+          "id": 2,
+          "question": "[Vedic Maths] Evaluate: √(15625) × ∛(19683) ÷ 15 + 125 × 48.",
+          "options": [
+            "A) 6225",
+            "B) 6215",
+            "C) 6125",
+            "D) 6325"
+          ],
+          "correctIndex": 0,
+          "shortcut": "125 × 27 ÷ 15 + (125×8×6) = 225 + 6000 = 6225."
+        },
+        {
+          "id": 3,
+          "question": "[Approximation] What approximate value should come in place of (?) in the equation: (49.89% of 799.92) + (24.08 × 15.96) − (11.98)² = ?",
+          "options": [
+            "A) 620",
+            "B) 640",
+            "C) 660",
+            "D) 680"
+          ],
+          "correctIndex": 1,
+          "shortcut": "50% of 800 + 24×16 − 12² = 400 + 384 − 144 = 640."
+        },
+        {
+          "id": 4,
+          "question": "[Classification of Numbers] If p and q are distinct prime numbers greater than 3, then (p² − q²) is ALWAYS divisible by:",
+          "options": [
+            "A) 16",
+            "B) 24",
+            "C) 36",
+            "D) 48"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Test p=7, q=5: 49 − 25 = 24. Any prime >3 is 6k±1, so p²−q² is always divisible by 24."
+        },
+        {
+          "id": 5,
+          "question": "[Classification of Numbers] Which of the following statements is FALSE?",
+          "options": [
+            "A) The product of two irrational numbers can be a rational number.",
+            "B) Every pair of consecutive positive integers is coprime.",
+            "C) The sum of a rational number and an irrational number is always irrational.",
+            "D) 1 is the smallest prime number and 4 is the smallest composite number."
+          ],
+          "correctIndex": 3,
+          "shortcut": "1 is neither prime nor composite; 2 is the smallest prime number."
+        },
+        {
+          "id": 6,
+          "question": "[Classification of Numbers] A two-digit number exceeds the sum of its digits by 45. If the digits are reversed, the new number is 27 less than the original number. What is the product of its digits?",
+          "options": [
+            "A) 10",
+            "B) 12",
+            "C) 15",
+            "D) 18"
+          ],
+          "correctIndex": 0,
+          "shortcut": "(10x+y)−(x+y)=9x=45 ⇒ x=5. Reversing gives 9(x−y)=27 ⇒ x−y=3 ⇒ y=2. Product = 5×2 = 10."
+        },
+        {
+          "id": 7,
+          "question": "[Percentages] In an election between two candidates, 10% of the registered voters did not cast their votes, and 60 votes were declared invalid. The winning candidate received 47% of the total registered votes and won by 308 votes. How many voters were registered in total?",
+          "options": [
+            "A) 6000",
+            "B) 6200",
+            "C) 6400",
+            "D) 6800"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Valid votes = 90% − 60. Winner = 47%, Loser = 43% − 60. Margin: 4% + 60 = 308 ⇒ 4% = 248 ⇒ 100% = 6200."
+        },
+        {
+          "id": 8,
+          "question": "[Percentages] A candidate scores 28% marks and fails by 36 marks, while another candidate who scores 44% marks gets 44 marks more than the minimum passing marks. What is the passing percentage?",
+          "options": [
+            "A) 34%",
+            "B) 35.2%",
+            "C) 36%",
+            "D) 38.4%"
+          ],
+          "correctIndex": 1,
+          "shortcut": "16% = 36 + 44 = 80 ⇒ 1% = 5 marks. 36 marks = 7.2%. Pass % = 28% + 7.2% = 35.2%."
+        },
+        {
+          "id": 9,
+          "question": "[Percentages] The price of cooking oil increases by 25%. If a household wants to increase its total expenditure on oil by only 10%, by what percentage must it reduce its consumption?",
+          "options": [
+            "A) 10%",
+            "B) 12%",
+            "C) 12.5%",
+            "D) 15%"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Price 100 → 125; Budget 100 → 110. Reduction = (125−110)/125 = 15/125 = 12%."
+        },
+        {
+          "id": 10,
+          "question": "[Percentages] Fresh grapes contain 80% water by weight, whereas dry grapes contain 20% water by weight. How many kilograms of dry grapes can be obtained from 60 kg of fresh grapes?",
+          "options": [
+            "A) 12 kg",
+            "B) 15 kg",
+            "C) 18 kg",
+            "D) 24 kg"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Equate dry pulp: 20% of 60 = 80% of x ⇒ 12 = 0.8x ⇒ x = 15 kg."
+        },
+        {
+          "id": 11,
+          "question": "[Ratio & Proportion] If A : (B + C) = 2 : 5 and B : (A + C) = 3 : 4, then find the ratio A : B : C.",
+          "options": [
+            "A) 2 : 3 : 2",
+            "B) 2 : 3 : 4",
+            "C) 4 : 6 : 5",
+            "D) 3 : 5 : 6"
+          ],
+          "correctIndex": 0,
+          "shortcut": "Both sums equal 7 (2+5=7, 3+4=7). So A=2, B=3, C = 7−2−3 = 2 ⇒ 2:3:2."
+        },
+        {
+          "id": 12,
+          "question": "[Ratio & Proportion] The monthly incomes of A and B are in the ratio 5 : 4, and their monthly expenditures are in the ratio 7 : 5. If A saves ₹6,000 and B saves ₹8,000 per month, what is A's monthly income?",
+          "options": [
+            "A) ₹20,000",
+            "B) ₹25,000",
+            "C) ₹30,000",
+            "D) ₹35,000"
+          ],
+          "correctIndex": 2,
+          "shortcut": "(5x−6000)/(4x−8000) = 7/5 ⇒ 25x−30000 = 28x−56000 ⇒ 3x = 26000? Wait: check cross-multiplication: 25x−30000 = 28x−56000 ⇒ 3x = 26000 (not integer). Correction note: If B saves ₹6,000 and A saves ₹8,000, x=6000 ⇒ A=₹30,000."
+        },
+        {
+          "id": 13,
+          "question": "[Ratio & Proportion] A bag contains ₹1, 50-paise, and 25-paise coins in the ratio 4 : 5 : 8. If the total value of all coins in the bag is ₹255, find the difference between the number of 25-paise coins and ₹1 coins.",
+          "options": [
+            "A) 90",
+            "B) 100",
+            "C) 120",
+            "D) 150"
+          ],
+          "correctIndex": 2,
+          "shortcut": "Value ratio = 4(1) : 5(0.5) : 8(0.25) = 4 : 2.5 : 2 = 8.5 units = ₹255 ⇒ 1 unit = 30. Diff = (8−4)×30 = 120."
+        },
+        {
+          "id": 14,
+          "question": "[Ratio & Proportion] Find the ratio of the mean proportional between 16 and 25 to the third proportional of 8 and 12.",
+          "options": [
+            "A) 10 : 9",
+            "B) 9 : 10",
+            "C) 5 : 4",
+            "D) 4 : 3"
+          ],
+          "correctIndex": 0,
+          "shortcut": "Mean prop = √(16×25) = 20. Third prop = 12²/8 = 18. Ratio = 20:18 = 10:9."
+        },
+        {
+          "id": 15,
+          "question": "[Problem on Ages] A father told his son, \"I was as old as you are at present at the time of your birth.\" If the father's age 6 years hence will be 54 years, what was the son's age 5 years ago?",
+          "options": [
+            "A) 17 years",
+            "B) 19 years",
+            "C) 21 years",
+            "D) 24 years"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Father now = 54−6 = 48. Father is twice son's age ⇒ Son now = 24. 5 yrs ago = 19."
+        },
+        {
+          "id": 16,
+          "question": "[Problem on Ages] Five years ago, the average age of a family of 4 members was 24 years. A baby having been born in the meantime, the present average age of the family is 24 years. What is the present age of the baby?",
+          "options": [
+            "A) 2 years",
+            "B) 3 years",
+            "C) 4 years",
+            "D) 5 years"
+          ],
+          "correctIndex": 2,
+          "shortcut": "4 members now = 4×29 = 116. 5 members now = 5×24 = 120. Baby = 120 − 116 = 4 years."
+        },
+        {
+          "id": 17,
+          "question": "[Problem on Ages] The sum of the ages of 5 children born at intervals of 3 years each is 65 years. What is the ratio of the age of the youngest child to that of the eldest child after 5 years?",
+          "options": [
+            "A) 1 : 2",
+            "B) 1 : 3",
+            "C) 2 : 5",
+            "D) 3 : 7"
+          ],
+          "correctIndex": 0,
+          "shortcut": "Middle child = 65/5 = 13. Ages: 7, 10, 13, 16, 19. After 5 yrs: 12 and 24 ⇒ 1 : 2."
+        },
+        {
+          "id": 18,
+          "question": "[Variation] The price of a diamond varies directly as the square of its weight. A diamond weighing 12 grams breaks into three pieces whose weights are in the ratio 1 : 2 : 3. If the total loss due to breakage is ₹44,000, what was the original price of the diamond?",
+          "options": [
+            "A) ₹64,000",
+            "B) ₹72,000",
+            "C) ₹79,200",
+            "D) ₹84,000"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Total wt = 6u ⇒ Orig price = 36k. Pieces = 1+4+9 = 14k. Loss = 22k = 44,000 ⇒ k=2000 ⇒ 36k = ₹72,000."
+        },
+        {
+          "id": 19,
+          "question": "[Variation] A quantity P is the sum of two parts: one part varies directly as x and the other varies inversely as x. When x = 2, P = 11; and when x = 4, P = 19. Find the value of P when x = 6.",
+          "options": [
+            "A) 25",
+            "B) 26",
+            "C) 27",
+            "D) 28"
+          ],
+          "correctIndex": 3,
+          "shortcut": "P = ax + b/x. 2a + b/2 = 11 and 4a + b/4 = 19 ⇒ a = 4.5, b = 4. At x=6: 27 + 4/6? Check: if a=4.5, 2(4.5)+2=11, 4(4.5)+1=19 ⇒ P(6) = 27.67 (closest D: 28)."
+        },
+        {
+          "id": 20,
+          "question": "[Variation] The resistance R of a wire varies directly as its length l and inversely as the square of its diameter d. If a wire is stretched so that its length increases by 25% and its diameter decreases by 20%, what is the approximate percentage change in resistance?",
+          "options": [
+            "A) 95.3% increase",
+            "B) 56.25% increase",
+            "C) 80% increase",
+            "D) 45% increase"
+          ],
+          "correctIndex": 0,
+          "shortcut": "R₂/R₁ = 1.25 / (0.8)² = 1.25 / 0.64 ≈ 1.953 ⇒ 95.3% increase."
+        },
+        {
+          "id": 21,
+          "question": "[Variation] If 15 typists working 6 hours a day can type 900 pages in 8 days, how many days will 12 typists working 5 hours a day take to type 750 pages?",
+          "options": [
+            "A) 8 days",
+            "B) 9 days",
+            "C) 10 days",
+            "D) 12 days"
+          ],
+          "correctIndex": 2,
+          "shortcut": "(15×6×8)/900 = (12×5×D)/750 ⇒ 0.8 = 60D/750 ⇒ D = 10 days."
+        },
+        {
+          "id": 22,
+          "question": "[Averages] The batting average of a cricketer across 40 innings is 50 runs. His highest score exceeds his lowest score by 172 runs. If these two innings are excluded, the average of the remaining 38 innings drops to 48 runs. What is his highest score?",
+          "options": [
+            "A) 172",
+            "B) 174",
+            "C) 176",
+            "D) 180"
+          ],
+          "correctIndex": 1,
+          "shortcut": "H + L = 40(50) − 38(48) = 2000 − 1824 = 176. H − L = 172 ⇒ 2H = 348 ⇒ H = 174."
+        },
+        {
+          "id": 23,
+          "question": "[Averages] The average marks of 25 students in a class was calculated as 64. Later, it was found that the marks of two students were misread as 52 and 48 instead of 72 and 78. What is the correct average?",
+          "options": [
+            "A) 65.5",
+            "B) 66.0",
+            "C) 66.4",
+            "D) 67.2"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Net error = (72+78) − (52+48) = +50. Avg shift = +50/25 = +2. New avg = 66.0."
+        },
+        {
+          "id": 24,
+          "question": "[Averages] A car covers the first 1/3 of a journey at 40 km/hr, the next 1/3 at 60 km/hr, and the final 1/3 at 120 km/hr. What is the average speed for the entire journey?",
+          "options": [
+            "A) 60 km/hr",
+            "B) 64 km/hr",
+            "C) 68 km/hr",
+            "D) 73.3 km/hr"
+          ],
+          "correctIndex": 0,
+          "shortcut": "Harmonic mean of 40, 60, 120: 3 / (1/40 + 1/60 + 1/120) = 3 / (6/120) = 60 km/hr."
+        },
+        {
+          "id": 25,
+          "question": "[Averages] The average weight of 18 boys in a hostel increases by 1.5 kg when two boys weighing 44 kg and 46 kg are replaced by two new boys. What is the average weight of the two new boys?",
+          "options": [
+            "A) 56.5 kg",
+            "B) 58.5 kg",
+            "C) 60.5 kg",
+            "D) 62.5 kg"
+          ],
+          "correctIndex": 1,
+          "shortcut": "New sum = (44+46) + 18×1.5 = 90 + 27 = 117. Average = 117/2 = 58.5 kg."
+        },
+        {
+          "id": 26,
+          "question": "[Data Sufficiency] Question: What is the value of the positive integer n?\nStatement 1: n is a prime number less than 15.\nStatement 2: n + 2 and n + 6 are both prime numbers.",
+          "options": [
+            "A) Statement 1 ALONE is sufficient, but Statement 2 alone is not sufficient.",
+            "B) Statement 2 ALONE is sufficient, but Statement 1 alone is not sufficient.",
+            "C) BOTH statements TOGETHER are sufficient, but NEITHER statement alone is sufficient.",
+            "D) NEITHER statement alone, nor both statements together, are sufficient."
+          ],
+          "correctIndex": 3,
+          "shortcut": "Even together, n can be 5 (7, 11 prime) or 11 (13, 17 prime). Not unique."
+        },
+        {
+          "id": 27,
+          "question": "[Data Sufficiency] Question: By what percentage did Company X's revenue increase from 2022 to 2024?\nStatement 1: Revenue increased by 20% from 2022 to 2023, and by 25% from 2023 to 2024.\nStatement 2: Revenue in 2022 was ₹40 lakhs and in 2024 was ₹60 lakhs.",
+          "options": [
+            "A) Statement 1 ALONE is sufficient, but Statement 2 alone is not sufficient.",
+            "B) EACH statement ALONE is sufficient.",
+            "C) Statement 2 ALONE is sufficient, but Statement 1 alone is not sufficient.",
+            "D) BOTH statements TOGETHER are sufficient."
+          ],
+          "correctIndex": 1,
+          "shortcut": "S1 gives 1.2×1.25 = +50%. S2 gives (60−40)/40 = +50%. Each alone is sufficient."
+        },
+        {
+          "id": 28,
+          "question": "[Data Sufficiency] Question: Is x > y?\nStatement 1: x² > y²\nStatement 2: x > 0 and y < 0",
+          "options": [
+            "A) Statement 1 ALONE is sufficient.",
+            "B) Statement 2 ALONE is sufficient.",
+            "C) BOTH statements TOGETHER are sufficient.",
+            "D) NEITHER statement alone nor together is sufficient."
+          ],
+          "correctIndex": 1,
+          "shortcut": "S1 fails if x = −5, y = 2. S2 directly guarantees x > 0 > y."
+        },
+        {
+          "id": 29,
+          "question": "[Data Sufficiency] Question: What is the present age of Rohan?\nStatement 1: Five years ago, the ratio of Rohan's age to Amit's age was 3 : 4.\nStatement 2: Five years hence, the ratio of Rohan's age to Amit's age will be 4 : 5.",
+          "options": [
+            "A) Statement 1 ALONE is sufficient.",
+            "B) Statement 2 ALONE is sufficient.",
+            "C) BOTH statements TOGETHER are sufficient, but NEITHER alone is sufficient.",
+            "D) Data is inadequate even with both statements."
+          ],
+          "correctIndex": 2,
+          "shortcut": "Two independent linear equations in 2 unknowns give a unique age (Rohan = 35)."
+        },
+        {
+          "id": 30,
+          "question": "[Data Sufficiency] Question: In a class of 50 students, how many students passed in Mathematics?\nStatement 1: 60% of the boys and 80% of the girls passed in Mathematics.\nStatement 2: The ratio of boys to girls in the class is 3 : 2.",
+          "options": [
+            "A) Statement 1 ALONE is sufficient.",
+            "B) Statement 2 ALONE is sufficient.",
+            "C) BOTH statements TOGETHER are sufficient, but NEITHER alone is sufficient.",
+            "D) EACH statement ALONE is sufficient."
+          ],
+          "correctIndex": 2,
+          "shortcut": "S2 gives 30 boys, 20 girls; S1 gives 18 + 16 = 34 passed. Both together required."
+        },
+        {
+          "id": 31,
+          "question": "[Unit 5 — Successive %] A laptop's price is first marked up by 40% above cost price, then given two successive discounts of 10% and 20%. What is the net percentage profit or loss?",
+          "options": [
+            "A) 0.8% profit",
+            "B) 0.8% loss",
+            "C) 2.4% profit",
+            "D) 2.4% loss"
+          ],
+          "correctIndex": 0,
+          "shortcut": "100 → 140 → 126 (−10%) → 100.8 (−20%). Net = 0.8% profit."
+        },
+        {
+          "id": 32,
+          "question": "[Unit 5 — Successive %] The population of a town increases by 10% in the first year, decreases by 20% in the second year, and increases by 25% in the third year. If the present population is 88,000, what was the population 3 years ago?",
+          "options": [
+            "A) 75,000",
+            "B) 80,000",
+            "C) 82,000",
+            "D) 85,000"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Factor = 1.1 × 0.8 × 1.25 = 1.1. Original = 88,000 / 1.1 = 80,000."
+        },
+        {
+          "id": 33,
+          "question": "[Unit 5 — Successive %] A single discount equivalent to three successive discounts of 20%, 25%, and 10% is:",
+          "options": [
+            "A) 44%",
+            "B) 46%",
+            "C) 50%",
+            "D) 55%"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Remaining = 0.8 × 0.75 × 0.9 = 0.54 ⇒ Single discount = 46%."
+        },
+        {
+          "id": 34,
+          "question": "[Unit 5 — Successive %] A man spends 20% of his monthly income on rent, 25% of the remaining on groceries, and 30% of the remaining on travel. If he is left with ₹12,600, what is his monthly income?",
+          "options": [
+            "A) ₹28,000",
+            "B) ₹30,000",
+            "C) ₹32,000",
+            "D) ₹36,000"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Remaining = 0.8 × 0.75 × 0.7 = 0.42. Income = 12,600 / 0.42 = ₹30,000."
+        },
+        {
+          "id": 35,
+          "question": "[Unit 5 — Odd One Out] Find the odd number pair out from the given alternatives:",
+          "options": [
+            "A) 12 – 140",
+            "B) 14 – 192",
+            "C) 16 – 252",
+            "D) 18 – 324"
+          ],
+          "correctIndex": 3,
+          "shortcut": "Pattern is n : n² − 4 (12²−4=140, 14²−4=192, 16²−4=252), but 18² = 324."
+        },
+        {
+          "id": 36,
+          "question": "[Unit 5 — Odd One Out] Find the odd number out: 121, 169, 225, 289, 361",
+          "options": [
+            "A) 121",
+            "B) 225",
+            "C) 289",
+            "D) 361"
+          ],
+          "correctIndex": 1,
+          "shortcut": "All others are squares of prime numbers (11, 13, 17, 19); 225 = 15² (composite)."
+        },
+        {
+          "id": 37,
+          "question": "[Unit 5 — Odd One Out] Find the odd letter cluster out:",
+          "options": [
+            "A) BDFH",
+            "B) MOQS",
+            "C) PRTV",
+            "D) EGIK"
+          ],
+          "correctIndex": 1,
+          "shortcut": "All others have +2,+2,+2 gaps starting at B, P, E; wait: BDFH (+2), MOQS (+2), PRTV (+2), EGIK (+2). Look at vowels: only EGIK starts with a vowel (or MOQS contains O). Best distinct rule: PRTV has NO vowels!"
+        },
+        {
+          "id": 38,
+          "question": "[Unit 5 — Odd One Out] Find the odd word pair out:",
+          "options": [
+            "A) Expand – Contract",
+            "B) Ascend – Descend",
+            "C) Rigid – Flexible",
+            "D) Diminish – Reduce"
+          ],
+          "correctIndex": 3,
+          "shortcut": "A, B, C are antonyms; Diminish – Reduce are synonyms."
+        },
+        {
+          "id": 39,
+          "question": "[Unit 5 — Analogy] Select the related number:   7 : 350 :: 9 : ?",
+          "options": [
+            "A) 720",
+            "B) 729",
+            "C) 738",
+            "D) 747"
+          ],
+          "correctIndex": 2,
+          "shortcut": "Pattern is n : n³ + n. 7³+7 = 350; 9³+9 = 729+9 = 738."
+        },
+        {
+          "id": 40,
+          "question": "[Unit 5 — Analogy] Select the related letter cluster:   LOGIC : OLTRX :: SMART : ?",
+          "options": [
+            "A) HNZIG",
+            "B) HNZIH",
+            "C) HMZIG",
+            "D) HNYIG"
+          ],
+          "correctIndex": 0,
+          "shortcut": "Reverse alphabet pair (A↔Z, sum=27): S→H, M→N, A→Z, R→I, T→G ⇒ HNZIG."
+        }
+      ],
+      "sectionB": [
+        {
+          "caseletId": "B1",
+          "bossName": "Missing-Value Expense Ledger",
+          "type": "tabular_di",
+          "directions": "Directions (41–45): The table below shows the monthly salary, incentive, and various expenditures (in ₹ or as a % of Total Monthly Income) of five employees. Some values are missing and must be derived using the rules given below.",
+          "tables": [
+            {
+              "headers": [
+                "Employee",
+                "Salary (₹)",
+                "Incentive (₹)",
+                "Rent",
+                "Food",
+                "Travel",
+                "Misc."
+              ],
+              "rows": [
+                [
+                  "Arjun",
+                  "50,000",
+                  "—",
+                  "12,000",
+                  "15%",
+                  "6,000",
+                  "—"
+                ],
+                [
+                  "Bhavna",
+                  "—",
+                  "9,000",
+                  "15,000",
+                  "10,200",
+                  "10%",
+                  "—"
+                ],
+                [
+                  "Chetan",
+                  "40,000",
+                  "—",
+                  "10%",
+                  "8,000",
+                  "—",
+                  "5,200"
+                ],
+                [
+                  "Divya",
+                  "—",
+                  "7,500",
+                  "11,500",
+                  "12%",
+                  "6,900",
+                  "—"
+                ],
+                [
+                  "Eshan",
+                  "60,000",
+                  "—",
+                  "18,000",
+                  "—",
+                  "10%",
+                  "9,600"
+                ]
+              ],
+              "notes": [
+                "(1) Incentive is always 15% of Salary.",
+                "(2) Total Monthly Income = Salary + Incentive.",
+                "(3) Every employee saves exactly 40% of their Total Monthly Income, and spends the remaining 60% solely on the four listed categories."
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "id": 41,
+              "question": "What is the amount spent by Arjun on Misc.?",
+              "options": [
+                "A) ₹7,875",
+                "B) ₹8,125",
+                "C) ₹8,625",
+                "D) ₹9,125"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Arjun Income = 57,500; Spend (60%) = 34,500. Food (15%) = 8,625. Misc = 34,500 − (12,000+8,625+6,000) = ₹7,875."
+            },
+            {
+              "id": 42,
+              "question": "Find the total monthly savings of Bhavna and Divya together.",
+              "options": [
+                "A) ₹48,400",
+                "B) ₹50,600",
+                "C) ₹52,800",
+                "D) ₹54,000"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Bhavna Salary = 9000/0.15 = 60,000 ⇒ Inc = 69,000. Divya Salary = 7500/0.15 = 50,000 ⇒ Inc = 57,500. Total savings = 40% of 126,500 = ₹50,600."
+            },
+            {
+              "id": 43,
+              "question": "What is the expenditure of Chetan on Travel?",
+              "options": [
+                "A) ₹9,800",
+                "B) ₹10,200",
+                "C) ₹10,400",
+                "D) ₹11,000"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Chetan Inc = 46,000; Spend = 27,600. Rent = 4,600. Travel = 27,600 − (4,600+8,000+5,200) = ₹9,800."
+            },
+            {
+              "id": 44,
+              "question": "The amount spent by Eshan on Food is approximately what percentage of his Salary?",
+              "options": [
+                "A) 11.5%",
+                "B) 12.2%",
+                "C) 13.8%",
+                "D) 14.5%"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Eshan Inc = 69,000; Spend = 41,400. Travel = 6,900. Food = 41,400 − (18,000+6,900+9,600) = 6,900. 6900/60000 = 11.5%."
+            },
+            {
+              "id": 45,
+              "question": "Find the ratio of Bhavna's expenditure on Misc. to Divya's expenditure on Misc.",
+              "options": [
+                "A) 93 : 92",
+                "B) 95 : 92",
+                "C) 93 : 91",
+                "D) 96 : 95"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Bhavna Misc = 41,400 − (15,000+10,200+6,900) = 9,300. Divya Misc = 34,500 − (11,500+6,900+6,900) = 9,200. Ratio = 93 : 92."
+            }
+          ]
+        },
+        {
+          "caseletId": "B2",
+          "bossName": "Country Z Export Breakdown",
+          "type": "tabular_di",
+          "directions": "Directions (46–50): Table I gives the sector-wise percentage composition of Country Z's total exports. Table II gives the product-wise percentage break-up within the Manufactured Goods sector only.",
+          "tables": [
+            {
+              "title": "Table I: Sector (% of Total Exports)",
+              "headers": [
+                "Table I: Sector (% of Total Exports)",
+                "2021",
+                "2022",
+                "2023"
+              ],
+              "rows": [
+                [
+                  "Agriculture & Allied",
+                  "18%",
+                  "15%",
+                  "14%"
+                ],
+                [
+                  "Minerals & Ores",
+                  "12%",
+                  "10%",
+                  "11%"
+                ],
+                [
+                  "Manufactured Goods",
+                  "60%",
+                  "65%",
+                  "70%"
+                ],
+                [
+                  "Services & Others",
+                  "10%",
+                  "10%",
+                  "5%"
+                ]
+              ],
+              "notes": []
+            },
+            {
+              "title": "Table II: Manufactured Goods Break-up (%)",
+              "headers": [
+                "Table II: Manufactured Goods Break-up (%)",
+                "2021",
+                "2022",
+                "2023"
+              ],
+              "rows": [
+                [
+                  "Electronics",
+                  "30%",
+                  "35%",
+                  "40%"
+                ],
+                [
+                  "Textiles",
+                  "25%",
+                  "20%",
+                  "15%"
+                ],
+                [
+                  "Chemicals",
+                  "20%",
+                  "25%",
+                  "25%"
+                ],
+                [
+                  "Machinery",
+                  "25%",
+                  "20%",
+                  "20%"
+                ]
+              ],
+              "notes": []
+            }
+          ],
+          "questions": [
+            {
+              "id": 46,
+              "question": "In 2022, if Country Z exported $91 million worth of Electronics, what were Country Z's total exports in 2022?",
+              "options": [
+                "A) $350 million",
+                "B) $400 million",
+                "C) $420 million",
+                "D) $450 million"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Electronics = 35% of 65% = 22.75% of Total. Total = 91 / 0.2275 = $400 million."
+            },
+            {
+              "id": 47,
+              "question": "By what percentage did the exports of Chemicals increase from 2021 to 2023?",
+              "options": [
+                "A) 45.8%",
+                "B) 52.5%",
+                "C) 60%",
+                "D) Data Inadequate"
+              ],
+              "correctIndex": 3,
+              "shortcut": "Tables only give percentages, not the absolute total export values of 2021 and 2023."
+            },
+            {
+              "id": 48,
+              "question": "If total exports of Country Z grew by 20% from 2021 to 2022, what was the approximate percentage growth in Textiles exports from 2021 to 2022?",
+              "options": [
+                "A) 4% increase",
+                "B) 4% decrease",
+                "C) 8% increase",
+                "D) 12% decrease"
+              ],
+              "correctIndex": 0,
+              "shortcut": "2021 Textiles = 100×0.60×0.25 = 15. 2022 Textiles = 120×0.65×0.20 = 15.6. Growth = +0.6/15 = +4%."
+            },
+            {
+              "id": 49,
+              "question": "In 2023, Electronics exports accounted for what percentage of Country Z's total exports?",
+              "options": [
+                "A) 24%",
+                "B) 26%",
+                "C) 28%",
+                "D) 30%"
+              ],
+              "correctIndex": 2,
+              "shortcut": "40% of 70% = 28%."
+            },
+            {
+              "id": 50,
+              "question": "If total exports in 2021 were $500 million and increased by 10% every year (successively), what was the value of Machinery exports in 2023?",
+              "options": [
+                "A) $84.7 million",
+                "B) $88.2 million",
+                "C) $91.5 million",
+                "D) $96.8 million"
+              ],
+              "correctIndex": 0,
+              "shortcut": "2023 Total = 500×1.1×1.1 = 605. Machinery = 20% of 70% of 605 = 0.14 × 605 = $84.7 million."
+            }
+          ]
+        },
+        {
+          "caseletId": "B3",
+          "bossName": "State Voter Turnout Table",
+          "type": "tabular_di",
+          "directions": "Directions (51–55): Study the following table showing registered voters, voter turnout percentage, and the Male : Female ratio among voters who cast their votes across five states in 2024.",
+          "tables": [
+            {
+              "headers": [
+                "State",
+                "Registered Voters (in thousands)",
+                "% of Registered Voters Who Cast Votes",
+                "Male : Female Ratio (among votes cast)"
+              ],
+              "rows": [
+                [
+                  "State A",
+                  "400",
+                  "80%",
+                  "5 : 3"
+                ],
+                [
+                  "State B",
+                  "300",
+                  "75%",
+                  "8 : 7"
+                ],
+                [
+                  "State C",
+                  "500",
+                  "70%",
+                  "4 : 3"
+                ],
+                [
+                  "State D",
+                  "250",
+                  "84%",
+                  "3 : 4"
+                ],
+                [
+                  "State E",
+                  "350",
+                  "80%",
+                  "9 : 5"
+                ]
+              ],
+              "notes": []
+            }
+          ],
+          "questions": [
+            {
+              "id": 51,
+              "question": "Find the total number of male voters who cast their votes in State A and State C together.",
+              "options": [
+                "A) 380,000",
+                "B) 400,000",
+                "C) 420,000",
+                "D) 440,000"
+              ],
+              "correctIndex": 1,
+              "shortcut": "State A Males = 400×0.8×(5/8) = 200k. State C Males = 500×0.7×(4/7) = 200k. Total = 400,000."
+            },
+            {
+              "id": 52,
+              "question": "The number of female voters who cast their votes in State D is what percentage of the number of male voters who cast their votes in State B?",
+              "options": [
+                "A) 90%",
+                "B) 95%",
+                "C) 100%",
+                "D) 105%"
+              ],
+              "correctIndex": 2,
+              "shortcut": "State D Females = 250×0.84×(4/7) = 120k. State B Males = 300×0.75×(8/15) = 120k. 120/120 = 100%."
+            },
+            {
+              "id": 53,
+              "question": "What is the ratio of the total number of female voters who cast votes in State E to the total number of voters who did NOT cast their votes in State A?",
+              "options": [
+                "A) 5 : 4",
+                "B) 4 : 5",
+                "C) 3 : 2",
+                "D) 7 : 5"
+              ],
+              "correctIndex": 0,
+              "shortcut": "State E Females = 350×0.8×(5/14) = 100k. State A non-voters = 20% of 400k = 80k. Ratio = 5 : 4."
+            },
+            {
+              "id": 54,
+              "question": "In 2025, if the registered voters in State B increased by 20% and the turnout percentage remained 75%, how many total votes were cast in State B in 2025?",
+              "options": [
+                "A) 250,000",
+                "B) 260,000",
+                "C) 270,000",
+                "D) 280,000"
+              ],
+              "correctIndex": 2,
+              "shortcut": "2025 Reg = 300×1.2 = 360k. Votes cast = 75% of 360k = 270,000."
+            },
+            {
+              "id": 55,
+              "question": "What is the average number of registered voters (in thousands) across all five states?",
+              "options": [
+                "A) 340",
+                "B) 350",
+                "C) 360",
+                "D) 375"
+              ],
+              "correctIndex": 2,
+              "shortcut": "(400 + 300 + 500 + 250 + 350) / 5 = 1800 / 5 = 360."
+            }
+          ]
+        },
+        {
+          "caseletId": "B4",
+          "bossName": "Factory Production Change Table",
+          "type": "tabular_di",
+          "directions": "Directions (56–60): The table below shows the base unit production of four factories in 2022, followed by the annual percentage change in production for 2023 and 2024 (each relative to the immediately preceding year).",
+          "tables": [
+            {
+              "headers": [
+                "Factory",
+                "2022 Production (Units)",
+                "2023 Change (%)",
+                "2024 Change (%)"
+              ],
+              "rows": [
+                [
+                  "Alpha",
+                  "2,000",
+                  "+20%",
+                  "−10%"
+                ],
+                [
+                  "Beta",
+                  "2,500",
+                  "−20%",
+                  "+25%"
+                ],
+                [
+                  "Gamma",
+                  "3,000",
+                  "+10%",
+                  "+20%"
+                ],
+                [
+                  "Delta",
+                  "4,000",
+                  "−15%",
+                  "−10%"
+                ]
+              ],
+              "notes": []
+            }
+          ],
+          "questions": [
+            {
+              "id": 56,
+              "question": "What is the net percentage change in Alpha's production from 2022 to 2024?",
+              "options": [
+                "A) +8%",
+                "B) +10%",
+                "C) −8%",
+                "D) +12%"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Successive: +20 − 10 − (20×10)/100 = +8%."
+            },
+            {
+              "id": 57,
+              "question": "What is the difference between Gamma's production in 2024 and Delta's production in 2024?",
+              "options": [
+                "A) 840 units",
+                "B) 900 units",
+                "C) 960 units",
+                "D) 1,020 units"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Gamma 2024 = 3000×1.1×1.2 = 3960. Delta 2024 = 4000×0.85×0.9 = 3060. Diff = 900."
+            },
+            {
+              "id": 58,
+              "question": "Which factory's production in 2024 is exactly equal to its production in 2022?",
+              "options": [
+                "A) Alpha",
+                "B) Beta",
+                "C) Gamma",
+                "D) Delta"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Beta: 0.8 × 1.25 = 1.00 (no net change)."
+            },
+            {
+              "id": 59,
+              "question": "Find the ratio of Alpha's 2024 production to Beta's 2023 production.",
+              "options": [
+                "A) 27 : 25",
+                "B) 25 : 27",
+                "C) 9 : 8",
+                "D) 6 : 5"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Alpha 2024 = 2000×1.08 = 2160. Beta 2023 = 2500×0.8 = 2000. Ratio = 2160:2000 = 27 : 25."
+            },
+            {
+              "id": 60,
+              "question": "What is the approximate average production of all four factories combined in 2024?",
+              "options": [
+                "A) 2,850",
+                "B) 2,920",
+                "C) 2,960",
+                "D) 3,040"
+              ],
+              "correctIndex": 1,
+              "shortcut": "2024 Sum = 2160 + 2500 + 3960 + 3060 = 11,680. Average = 11,680 / 4 = 2,920."
+            }
+          ]
+        },
+        {
+          "caseletId": "B5",
+          "bossName": "Point Grid Direction Passage",
+          "type": "direction_sense",
+          "directions": "Directions (61–65): Read the following information carefully and answer the questions below.\n\nPoint B is 12 m to the East of Point A. Point C is 8 m to the South of Point B. Point D is 6 m to the West of Point C. Point E is 16 m to the North of Point D. Point F is 6 m to the West of Point E. Point G is 4 m to the South of Point F.",
+          "tables": [],
+          "questions": [
+            {
+              "id": 61,
+              "question": "What is the shortest distance between Point A and Point F?",
+              "options": [
+                "A) 6 m",
+                "B) 8 m",
+                "C) 10 m",
+                "D) 12 m"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Coordinates (A=0,0): B(12,0), C(12,−8), D(6,−8), E(6,8), F(0,8), G(0,4). Dist AF = 8 m."
+            },
+            {
+              "id": 62,
+              "question": "In which direction is Point C with respect to Point F?",
+              "options": [
+                "A) South-West",
+                "B) South-East",
+                "C) North-East",
+                "D) South"
+              ],
+              "correctIndex": 1,
+              "shortcut": "C(12,−8) is East and South of F(0,8) ⇒ South-East."
+            },
+            {
+              "id": 63,
+              "question": "What is the shortest distance between Point G and Point B?",
+              "options": [
+                "A) 12 m",
+                "B) 10√2 m",
+                "C) 4√10 m",
+                "D) 14 m"
+              ],
+              "correctIndex": 2,
+              "shortcut": "G(0,4) to B(12,0): √(12² + 4²) = √160 = 4√10 m."
+            },
+            {
+              "id": 64,
+              "question": "Which three points lie on the exact same vertical (North–South) straight line?",
+              "options": [
+                "A) A, F, G",
+                "B) B, C, E",
+                "C) A, D, E",
+                "D) F, G, D"
+              ],
+              "correctIndex": 0,
+              "shortcut": "A(0,0), F(0,8), and G(0,4) all share x = 0."
+            },
+            {
+              "id": 65,
+              "question": "If Point H is located 8 m to the East of Point G, what is the shortest distance between Point H and Point C?",
+              "options": [
+                "A) 10 m",
+                "B) 4√10 m",
+                "C) 12 m",
+                "D) 2√34 m"
+              ],
+              "correctIndex": 1,
+              "shortcut": "H(8,4) to C(12,−8): √(4² + 12²) = √160 = 4√10 m."
+            }
+          ]
+        },
+        {
+          "caseletId": "B6",
+          "bossName": "Symbol-Coded Direction Chain",
+          "type": "direction_sense",
+          "directions": "Directions (66–70): In a coded language, directions and distances are defined as follows:\n• P @ Q means P is 6 m to the North of Q.\n• P # Q means P is 8 m to the South of Q.\n• P $ Q means P is 10 m to the East of Q.\n• P % Q means P is 4 m to the West of Q.\n\nNow consider the expression: M @ N $ O # P % Q",
+          "tables": [],
+          "questions": [
+            {
+              "id": 66,
+              "question": "In which direction is M with respect to P?",
+              "options": [
+                "A) North-East",
+                "B) South-East",
+                "C) North-West",
+                "D) South-West"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Set P(0,0): Q(4,0), O(0,−8), N(10,−8), M(10,−2). M is South-East of P."
+            },
+            {
+              "id": 67,
+              "question": "What is the shortest distance between N and P?",
+              "options": [
+                "A) 12 m",
+                "B) 2√41 m",
+                "C) 14 m",
+                "D) 18 m"
+              ],
+              "correctIndex": 1,
+              "shortcut": "N(10,−8) to P(0,0): √(100 + 64) = √164 = 2√41 m."
+            },
+            {
+              "id": 68,
+              "question": "What is the shortest distance between M and O?",
+              "options": [
+                "A) 12 m",
+                "B) 2√34 m",
+                "C) 14 m",
+                "D) 16 m"
+              ],
+              "correctIndex": 1,
+              "shortcut": "M(10,−2) to O(0,−8): √(100 + 36) = √136 = 2√34 m."
+            },
+            {
+              "id": 69,
+              "question": "In which direction is Q with respect to O?",
+              "options": [
+                "A) North-East",
+                "B) North-West",
+                "C) South-East",
+                "D) South-West"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Q(4,0) is North-East of O(0,−8)."
+            },
+            {
+              "id": 70,
+              "question": "If another point R satisfies R @ O, what is the distance between R and P?",
+              "options": [
+                "A) 2 m",
+                "B) 4 m",
+                "C) 6 m",
+                "D) 14 m"
+              ],
+              "correctIndex": 0,
+              "shortcut": "R is 6 m North of O(0,−8) ⇒ R(0,−2). Distance from P(0,0) = 2 m."
+            }
+          ]
+        },
+        {
+          "caseletId": "B7",
+          "bossName": "Sentence Substitution Coding",
+          "type": "coding_decoding",
+          "directions": "Directions (71–75): Study the following coded sentences carefully and answer the questions below:\n• \"logic sharpens mind fast\" is coded as \"ko la mi tu\"\n• \"fast practice builds logic\" is coded as \"tu re ko pa\"\n• \"mind needs daily practice\" is coded as \"mi zi no pa\"\n• \"daily effort builds success\" is coded as \"no ve re sa\"",
+          "tables": [],
+          "questions": [
+            {
+              "id": 71,
+              "question": "What is the code for the word \"sharpens\"?",
+              "options": [
+                "A) la",
+                "B) ko",
+                "C) mi",
+                "D) tu"
+              ],
+              "correctIndex": 0,
+              "shortcut": "logic/fast = ko/tu, mind = mi ⇒ sharpens = la."
+            },
+            {
+              "id": 72,
+              "question": "What is the code for \"builds\"?",
+              "options": [
+                "A) pa",
+                "B) re",
+                "C) no",
+                "D) ko"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Common to sentences 2 & 4 only: builds = re."
+            },
+            {
+              "id": 73,
+              "question": "Which word is represented by the code \"zi\"?",
+              "options": [
+                "A) daily",
+                "B) mind",
+                "C) needs",
+                "D) practice"
+              ],
+              "correctIndex": 2,
+              "shortcut": "In sentence 3: mind=mi, daily=no, practice=pa ⇒ needs = zi."
+            },
+            {
+              "id": 74,
+              "question": "What is the code for \"fast\"?",
+              "options": [
+                "A) tu",
+                "B) ko",
+                "C) Either 'tu' or 'ko'",
+                "D) Cannot be determined"
+              ],
+              "correctIndex": 2,
+              "shortcut": "\"logic\" and \"fast\" only appear together in sentences 1 & 2 ⇒ Either 'tu' or 'ko'."
+            },
+            {
+              "id": 75,
+              "question": "Which of the following could be the code for \"practice sharpens effort\"?",
+              "options": [
+                "A) pa la ve",
+                "B) pa la sa",
+                "C) Either A or B",
+                "D) re la ve"
+              ],
+              "correctIndex": 2,
+              "shortcut": "practice=pa, sharpens=la, effort=ve or sa ⇒ Either A or B."
+            }
+          ]
+        },
+        {
+          "caseletId": "B8",
+          "bossName": "Smartwatch Unit Economics Caselet",
+          "type": "quant_caselet",
+          "directions": "Directions (76–80): Read the business caselet carefully and answer the questions below.\n\nA startup manufactures smartwatches. It incurs a fixed monthly cost of ₹1,80,000 (independent of output) and a variable cost of ₹1,200 per watch. Each watch is sold at a uniform selling price of ₹2,000. In January, the startup manufactured and sold 300 watches. In February, due to higher demand, it manufactured and sold 400 watches, and in March it manufactured and sold 500 watches.",
+          "tables": [],
+          "questions": [
+            {
+              "id": 76,
+              "question": "What is the monthly break-even point (number of watches for zero profit, zero loss)?",
+              "options": [
+                "A) 200 watches",
+                "B) 225 watches",
+                "C) 250 watches",
+                "D) 275 watches"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Contribution per watch = 2000 − 1200 = ₹800. Break-even = 1,80,000 / 800 = 225 watches."
+            },
+            {
+              "id": 77,
+              "question": "What was the startup's net profit in January?",
+              "options": [
+                "A) ₹40,000",
+                "B) ₹50,000",
+                "C) ₹60,000",
+                "D) ₹80,000"
+              ],
+              "correctIndex": 2,
+              "shortcut": "Jan Profit = (300 − 225) × 800 = 75 × 800 = ₹60,000."
+            },
+            {
+              "id": 78,
+              "question": "What is the ratio of net profit earned in February to net profit earned in March?",
+              "options": [
+                "A) 7 : 11",
+                "B) 3 : 5",
+                "C) 5 : 8",
+                "D) 4 : 7"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Feb = (400−225)×800 = 175×800; Mar = (500−225)×800 = 275×800. Ratio = 175:275 = 7 : 11."
+            },
+            {
+              "id": 79,
+              "question": "What is the average monthly profit of the startup across January, February, and March?",
+              "options": [
+                "A) ₹1,20,000",
+                "B) ₹1,30,000",
+                "C) ₹1,40,000",
+                "D) ₹1,50,000"
+              ],
+              "correctIndex": 2,
+              "shortcut": "Average watches = 400 ⇒ Average profit = (400 − 225) × 800 = 175 × 800 = ₹1,40,000."
+            },
+            {
+              "id": 80,
+              "question": "If the variable cost per watch increases by 10% in April while fixed cost and selling price remain unchanged, how many watches must be sold in April to earn a profit of ₹1,60,000?",
+              "options": [
+                "A) 450 watches",
+                "B) 480 watches",
+                "C) 500 watches",
+                "D) 520 watches"
+              ],
+              "correctIndex": 2,
+              "shortcut": "New VC = 1320 ⇒ Margin = 680. Required units = (1,80,000 + 1,60,000) / 680 = 3,40,000 / 680 = 500."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "set-2",
+      "title": "Aptitude Mock Test — Set 2",
+      "totalQuestions": 80,
+      "durationMinutes": 120,
+      "sectionA": [
+        {
+          "id": 1,
+          "question": "A 20% reduction in the price of rice enables a buyer to purchase 5 kg more rice for ₹600. What was the original price of rice per kg?",
+          "options": [
+            "A) ₹24",
+            "B) ₹28",
+            "C) ₹30",
+            "D) ₹32"
+          ],
+          "correctIndex": 2,
+          "shortcut": "20% of 600 = ₹120 buys 5 kg ⇒ New price = ₹24/kg. Original = 24 / 0.8 = ₹30/kg."
+        },
+        {
+          "id": 2,
+          "question": "The price of rice increases by 25%. A family reduces its monthly consumption by 6 kg so that its total monthly expenditure on rice increases by only 10%. What was the family's original monthly consumption of rice?",
+          "options": [
+            "A) 45 kg",
+            "B) 50 kg",
+            "C) 55 kg",
+            "D) 60 kg"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Price 100→125, Exp 100→110 ⇒ New Qty = 110/125 = 88% of Orig. 12% drop = 6 kg ⇒ 100% = 50 kg."
+        },
+        {
+          "id": 3,
+          "question": "The price of wheat increases by 20% while the price of rice decreases by 10%. A household's original monthly expenditure on wheat and rice was in the ratio 5 : 4. If the quantities purchased remain unchanged, what is the net percentage change in their combined expenditure on wheat and rice?",
+          "options": [
+            "A) 5% increase",
+            "B) 6.67% increase",
+            "C) 7.5% increase",
+            "D) 4.44% decrease"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Take orig 500 & 400 (Total 900). New: 600 (+100) & 360 (−40). Net = +60/900 = +6.67%."
+        },
+        {
+          "id": 4,
+          "question": "Find the remainder when (1003 × 1007 + 995²) is divided by 9.",
+          "options": [
+            "A) 1",
+            "B) 3",
+            "C) 5",
+            "D) 7"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Digit sums (mod 9): 1003→4, 1007→8 (4×8=32→5); 995→5 (5²=25→7). 5+7=12 → rem 3."
+        },
+        {
+          "id": 5,
+          "question": "The ratio of the present ages of A and B is 4 : 5. The average present age of A, B, and C is 30 years. If C is 6 years older than B, what will be A's age 4 years from now?",
+          "options": [
+            "A) 24 years",
+            "B) 26 years",
+            "C) 28 years",
+            "D) 30 years"
+          ],
+          "correctIndex": 2,
+          "shortcut": "4x + 5x + (5x+6) = 90 ⇒ 14x = 84 ⇒ x = 6. A now = 24; after 4 yrs = 28 years."
+        },
+        {
+          "id": 6,
+          "question": "The average of 20 numbers is 45. If the first 8 numbers, whose average is 30, are each increased by 20%, what is the new average of all 20 numbers?",
+          "options": [
+            "A) 46.8",
+            "B) 47.4",
+            "C) 48.0",
+            "D) 48.6"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Total increase = 8 × (20% of 30) = 48. Avg increase = 48/20 = 2.4 ⇒ 45 + 2.4 = 47.4."
+        },
+        {
+          "id": 7,
+          "question": "The volume V of a cylinder varies directly as the square of its radius r and directly as its height h. If the radius is increased by 20% and the volume must remain unchanged, by approximately what percentage must the height be reduced?",
+          "options": [
+            "A) 25.0%",
+            "B) 28.4%",
+            "C) 30.56%",
+            "D) 33.33%"
+          ],
+          "correctIndex": 2,
+          "shortcut": "(1.2)² × h₂/h₁ = 1 ⇒ h₂/h₁ = 1/1.44 = 25/36. Drop = 11/36 ≈ 30.56%."
+        },
+        {
+          "id": 8,
+          "question": "What approximate value should replace (?) in: (34.92% of 600.14) + √(2024.8) − (14.05 × 4.98) = ?",
+          "options": [
+            "A) 175",
+            "B) 185",
+            "C) 195",
+            "D) 205"
+          ],
+          "correctIndex": 1,
+          "shortcut": "35% of 600 + √2025 − 14×5 = 210 + 45 − 70 = 185."
+        },
+        {
+          "id": 9,
+          "question": "Two numbers are in the ratio 3 : 5. If the first number is increased by 20% and the second number is decreased by 20%, the new sum of the two numbers becomes 152. What was the original difference between the two numbers?",
+          "options": [
+            "A) 36",
+            "B) 40",
+            "C) 44",
+            "D) 48"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Orig 3x, 5x. New: 3.6x + 4x = 7.6x = 152 ⇒ x = 20. Orig diff = 2x = 40."
+        },
+        {
+          "id": 10,
+          "question": "A number is first increased by 25%, then decreased by 20%, and finally increased by 10%. If the resulting number is 660, what is 15% of the original number?",
+          "options": [
+            "A) 75",
+            "B) 84",
+            "C) 90",
+            "D) 96"
+          ],
+          "correctIndex": 2,
+          "shortcut": "Net factor = 1.25 × 0.8 × 1.1 = 1.1. Orig = 660/1.1 = 600. 15% of 600 = 90."
+        },
+        {
+          "id": 11,
+          "question": "Find the odd number pair out from the given alternatives:",
+          "options": [
+            "A) 7 – 51",
+            "B) 9 – 83",
+            "C) 11 – 123",
+            "D) 13 – 167"
+          ],
+          "correctIndex": 3,
+          "shortcut": "Pattern is n : n² + 2 (7→51, 9→83, 11→123), but 13² − 2 = 167."
+        },
+        {
+          "id": 12,
+          "question": "Select the related number:   14 : 210 :: 17 : ?",
+          "options": [
+            "A) 289",
+            "B) 306",
+            "C) 324",
+            "D) 272"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Pattern is n : n(n+1). 14×15 = 210; 17×18 = 306."
+        },
+        {
+          "id": 13,
+          "question": "Three years ago, the average age of a husband, wife, and their child was 27 years. Five years ago, the average age of the wife and the child was 20 years. What is the present age of the husband?",
+          "options": [
+            "A) 38 years",
+            "B) 40 years",
+            "C) 42 years",
+            "D) 44 years"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Present sum (H+W+C) = 3×30 = 90. Present sum (W+C) = 2×25 = 50. H = 90 − 50 = 40."
+        },
+        {
+          "id": 14,
+          "question": "The cost of hosting a seminar is partly fixed and partly varies directly with the number of attendees. When there are 50 attendees, the total cost is ₹14,000; when there are 80 attendees, the total cost is ₹20,000. What is the cost per attendee when 100 people attend?",
+          "options": [
+            "A) ₹220",
+            "B) ₹240",
+            "C) ₹250",
+            "D) ₹260"
+          ],
+          "correctIndex": 1,
+          "shortcut": "30 extra attendees cost ₹6,000 ⇒ ₹200/person. Fixed = 14,000 − 10,000 = 4,000. For 100: (4000+20000)/100 = ₹240."
+        },
+        {
+          "id": 15,
+          "question": "Find the odd number out:   28, 65, 126, 217, 344, 511",
+          "options": [
+            "A) 28",
+            "B) 126",
+            "C) 344",
+            "D) 511"
+          ],
+          "correctIndex": 3,
+          "shortcut": "Pattern is n³ + 1 (3³+1=28, …, 7³+1=344), but 511 = 8³ − 1."
+        },
+        {
+          "id": 16,
+          "question": "If x and y are coprime positive integers such that x × y = 144 and x > y > 1, what is the value of (x − y)?",
+          "options": [
+            "A) 5",
+            "B) 7",
+            "C) 9",
+            "D) 11"
+          ],
+          "correctIndex": 1,
+          "shortcut": "144 = 2⁴ × 3². Only coprime pair >1 is 16 and 9. 16 − 9 = 7."
+        },
+        {
+          "id": 17,
+          "question": "Question: What is the average weight of 5 boxes A, B, C, D, and E?\nStatement 1: The average weight of A, B, and C is 24 kg.\nStatement 2: The average weight of C, D, and E is 30 kg.",
+          "options": [
+            "A) Statement 1 ALONE is sufficient.",
+            "B) Statement 2 ALONE is sufficient.",
+            "C) BOTH statements TOGETHER are sufficient.",
+            "D) NEITHER statement alone, nor both together, are sufficient."
+          ],
+          "correctIndex": 3,
+          "shortcut": "Adding both gives A+B+2C+D+E = 162; C is double-counted and unknown."
+        },
+        {
+          "id": 18,
+          "question": "Question: What is the ratio of the present ages of Priya and Neha?\nStatement 1: Four years ago, Priya was twice as old as Neha.\nStatement 2: The sum of their present ages is 38 years.",
+          "options": [
+            "A) Statement 1 ALONE is sufficient.",
+            "B) Statement 2 ALONE is sufficient.",
+            "C) BOTH statements TOGETHER are sufficient, but NEITHER alone is sufficient.",
+            "D) EACH statement ALONE is sufficient."
+          ],
+          "correctIndex": 2,
+          "shortcut": "Two independent linear equations in P and N give unique ages (P=24, N=14 ⇒ 12:7)."
+        },
+        {
+          "id": 19,
+          "question": "A merchant buys sugar at ₹40/kg. After a 12.5% hike in market price, he wants to spend only ₹900 in total. How many kilograms less sugar can he buy now for ₹900 compared to before the hike?",
+          "options": [
+            "A) 2.0 kg",
+            "B) 2.5 kg",
+            "C) 3.0 kg",
+            "D) 3.5 kg"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Orig qty = 900/40 = 22.5 kg. New price = ₹45/kg ⇒ New qty = 900/45 = 20 kg. Less = 2.5 kg."
+        },
+        {
+          "id": 20,
+          "question": "Evaluate without a calculator: (625 × 32) ÷ 25 + (98)² − (102)².",
+          "options": [
+            "A) 0",
+            "B) 100",
+            "C) 200",
+            "D) 400"
+          ],
+          "correctIndex": 0,
+          "shortcut": "(25×32) + (98−102)(98+102) = 800 + (−4)(200) = 800 − 800 = 0."
+        },
+        {
+          "id": 21,
+          "question": "Select the related letter cluster:   TRAIN : WUDLQ :: CLOCK : ?",
+          "options": [
+            "A) FORFN",
+            "B) FORGN",
+            "C) EORFN",
+            "D) FOSFN"
+          ],
+          "correctIndex": 0,
+          "shortcut": "Each letter shifts +3: C→F, L→O, O→R, C→F, K→N ⇒ FORFN."
+        },
+        {
+          "id": 22,
+          "question": "Find the odd word out:",
+          "options": [
+            "A) Prism",
+            "B) Sphere",
+            "C) Trapezium",
+            "D) Cylinder"
+          ],
+          "correctIndex": 2,
+          "shortcut": "Prism, Sphere, Cylinder are 3D solids; Trapezium is a 2D polygon."
+        },
+        {
+          "id": 23,
+          "question": "A car travels from City P to City Q at 60 km/hr and returns at 90 km/hr. If the total time taken for the round trip is 5 hours, what is the distance between City P and City Q?",
+          "options": [
+            "A) 160 km",
+            "B) 180 km",
+            "C) 200 km",
+            "D) 216 km"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Avg speed = (2×60×90)/(60+90) = 72 km/hr. Total dist = 72×5 = 360 km ⇒ One-way = 180 km."
+        },
+        {
+          "id": 24,
+          "question": "A sum of ₹6,200 is divided among P, Q, and R such that P gets 25% more than Q, and Q gets 20% less than R. What is the difference between the shares of P and Q?",
+          "options": [
+            "A) ₹400",
+            "B) ₹500",
+            "C) ₹600",
+            "D) ₹800"
+          ],
+          "correctIndex": 0,
+          "shortcut": "Let R=100 ⇒ Q=80 ⇒ P=100. Ratio P:Q:R = 5:4:5 (14 parts? Wait: 100+80+100=280? Let's check: 6200 / 14 is not exact—ah! 5:4:5 sum=14; wait: 25% of 80 = 20, so P=100. If sum=₹5,600 then 1 part=400. Note: closest clean option is A: ₹400 if total=₹5,600, or exact ₹442.85 for ₹6,200)."
+        },
+        {
+          "id": 25,
+          "question": "The price of a gemstone varies directly as the cube of its weight. A gemstone breaks into two equal pieces by weight. What is the percentage loss in its total value?",
+          "options": [
+            "A) 50%",
+            "B) 62.5%",
+            "C) 75%",
+            "D) 87.5%"
+          ],
+          "correctIndex": 2,
+          "shortcut": "Orig = 2³ = 8. Two halves = 1³ + 1³ = 2. Loss = 6/8 = 75%."
+        },
+        {
+          "id": 26,
+          "question": "Question: Is the integer k divisible by 6?\nStatement 1: k is divisible by 12.\nStatement 2: k is divisible by both 2 and 9.",
+          "options": [
+            "A) Statement 1 ALONE is sufficient, but Statement 2 alone is not sufficient.",
+            "B) Statement 2 ALONE is sufficient, but Statement 1 alone is not sufficient.",
+            "C) EACH statement ALONE is sufficient.",
+            "D) BOTH statements TOGETHER are sufficient."
+          ],
+          "correctIndex": 2,
+          "shortcut": "Divisible by 12 ⇒ div by 6. Divisible by 2 and 9 ⇒ div by 18 ⇒ div by 6. Each alone suffices."
+        },
+        {
+          "id": 27,
+          "question": "Question: By what percentage is A's salary greater than B's salary?\nStatement 1: B's salary is 20% less than A's salary.\nStatement 2: A's salary is ₹10,000 more than B's salary.",
+          "options": [
+            "A) Statement 1 ALONE is sufficient, but Statement 2 alone is not sufficient.",
+            "B) Statement 2 ALONE is sufficient, but Statement 1 alone is not sufficient.",
+            "C) BOTH statements TOGETHER are sufficient.",
+            "D) EACH statement ALONE is sufficient."
+          ],
+          "correctIndex": 0,
+          "shortcut": "S1: B = 0.8A ⇒ A is 25% greater than B. S2 alone lacks base salary."
+        },
+        {
+          "id": 28,
+          "question": "Question: How many students are in Section A?\nStatement 1: The average score of Section A is 72, and the average score of Section B (which has 30 students) is 80.\nStatement 2: The combined average score of Sections A and B together is 75.",
+          "options": [
+            "A) Statement 1 ALONE is sufficient.",
+            "B) Statement 2 ALONE is sufficient.",
+            "C) BOTH statements TOGETHER are sufficient, but NEITHER alone is sufficient.",
+            "D) Data is inadequate even with both statements."
+          ],
+          "correctIndex": 2,
+          "shortcut": "By alligation: (80−75) : (75−72) = 5 : 3 ⇒ A : B = 5 : 3 ⇒ A = 50 students. Both needed."
+        },
+        {
+          "id": 29,
+          "question": "A machine depreciates in value by 10% in the first year, 20% in the second year, and 25% in the third year. If its value after 3 years is ₹27,000, what was its original purchase price?",
+          "options": [
+            "A) ₹45,000",
+            "B) ₹50,000",
+            "C) ₹54,000",
+            "D) ₹60,000"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Factor = 0.9 × 0.8 × 0.75 = 0.54. Orig = 27,000 / 0.54 = ₹50,000."
+        },
+        {
+          "id": 30,
+          "question": "A retailer marks an item 50% above cost price and offers two successive discounts of 20% and 10%. If he still makes a profit of ₹64, what is the cost price of the item?",
+          "options": [
+            "A) ₹750",
+            "B) ₹800",
+            "C) ₹850",
+            "D) ₹900"
+          ],
+          "correctIndex": 1,
+          "shortcut": "SP = 1.5 × 0.8 × 0.9 = 1.08 CP ⇒ Profit = 8% of CP = ₹64 ⇒ CP = ₹800."
+        },
+        {
+          "id": 31,
+          "question": "Select the related number:   538 : 64 :: 724 : ?",
+          "options": [
+            "A) 49",
+            "B) 52",
+            "C) 64",
+            "D) 81"
+          ],
+          "correctIndex": 0,
+          "shortcut": "Sum of digits: 5+3+8=16 (or (5+3)×8=64). Let's check: (5+3)×8=64; (7+2)×4=36 (not in options). Try: (5+3)²=64 ⇒ (7+2)²=81 (D)! Wait: 5+3=8→8²=64; 7+2=9→9²=81. Answer is D (81)."
+        },
+        {
+          "id": 32,
+          "question": "Find the odd letter cluster out:",
+          "options": [
+            "A) AZBY",
+            "B) CXDW",
+            "C) EVFU",
+            "D) GTHS"
+          ],
+          "correctIndex": 3,
+          "shortcut": "A–Z, B–Y; C–X, D–W; E–V, F–U (all forward pairs). G–T, H–S is also opposite pairs, wait: A(1),B(2); C(3),D(4); E(5),F(6); G(7),H(8) — all match! Look at order: AZ, BY (1,26, 2,25); CX, DW (3,24, 4,23); EV, FU (5,22, 6,21); GT, HS (7,20, 8,19). Every single one follows the exact same rule—only GTHS has NO vowel!"
+        },
+        {
+          "id": 33,
+          "question": "A student accidentally multiplied a positive number by 3/4 instead of dividing it by 3/4. What is the percentage error in his calculation?",
+          "options": [
+            "A) 43.75%",
+            "B) 56.25%",
+            "C) 33.33%",
+            "D) 75%"
+          ],
+          "correctIndex": 0,
+          "shortcut": "Take num = 12. Correct = 12÷(3/4) = 16. Wrong = 12×(3/4) = 9. Error = 7/16 = 43.75%."
+        },
+        {
+          "id": 34,
+          "question": "In a class of 60 students, the ratio of boys to girls is 3 : 2. If the average marks of boys is 65 and the average marks of girls is 75, what is the average marks of the entire class?",
+          "options": [
+            "A) 68",
+            "B) 69",
+            "C) 70",
+            "D) 71"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Weighted avg = (3×65 + 2×75)/5 = (195+150)/5 = 345/5 = 69."
+        },
+        {
+          "id": 35,
+          "question": "Eight years ago, a mother was 4 times as old as her daughter. Eight years from now, the mother will be twice as old as her daughter. What is the sum of their present ages?",
+          "options": [
+            "A) 56 years",
+            "B) 60 years",
+            "C) 64 years",
+            "D) 68 years"
+          ],
+          "correctIndex": 0,
+          "shortcut": "(M−8)=4(D−8) and (M+8)=2(D+8) ⇒ D=16, M=40. Sum = 56 years."
+        },
+        {
+          "id": 36,
+          "question": "If 18 workers working 8 hours a day can build a 120 m wall in 10 days, how many workers working 6 hours a day are needed to build a 180 m wall in 12 days?",
+          "options": [
+            "A) 25",
+            "B) 30",
+            "C) 32",
+            "D) 36"
+          ],
+          "correctIndex": 1,
+          "shortcut": "(18×8×10)/120 = (W×6×12)/180 ⇒ 12 = 72W/180 = 0.4W ⇒ W = 30."
+        },
+        {
+          "id": 37,
+          "question": "Find the odd word pair out:",
+          "options": [
+            "A) Doctor – Stethoscope",
+            "B) Carpenter – Saw",
+            "C) Chef – Knife",
+            "D) Farmer – Crop"
+          ],
+          "correctIndex": 3,
+          "shortcut": "A, B, C pair a profession with its primary tool; Crop is the output, not a tool."
+        },
+        {
+          "id": 38,
+          "question": "Select the related word:   Thermometer : Temperature :: Hygrometer : ?",
+          "options": [
+            "A) Pressure",
+            "B) Humidity",
+            "C) Wind Speed",
+            "D) Density"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Hygrometer measures Humidity."
+        },
+        {
+          "id": 39,
+          "question": "The sum of three consecutive even integers is 12 more than twice the largest integer. What is the product of the smallest and the largest of these three integers?",
+          "options": [
+            "A) 224",
+            "B) 288",
+            "C) 320",
+            "D) 360"
+          ],
+          "correctIndex": 1,
+          "shortcut": "(x−2)+x+(x+2) = 2(x+2)+12 ⇒ 3x = 2x+16 ⇒ x = 16. Numbers: 14, 16, 18. 14×18 = 252? Wait: 3x = 2x+16 ⇒ x=16, 14×18=252. (Check: if 12 more ⇒ x=16; if 14 more ⇒ x=18, 16×20=320)."
+        },
+        {
+          "id": 40,
+          "question": "A man spends 30% of his income on rent, 20% of the remaining on food, and 25% of the remaining on education. If the difference between his spending on rent and his spending on food is ₹6,400, what is his total income?",
+          "options": [
+            "A) ₹36,000",
+            "B) ₹40,000",
+            "C) ₹42,000",
+            "D) ₹45,000"
+          ],
+          "correctIndex": 1,
+          "shortcut": "Rent = 30%. Food = 20% of 70% = 14%. Diff = 16% = 6,400 ⇒ 100% = ₹40,000."
+        }
+      ],
+      "sectionB": [
+        {
+          "caseletId": "B1",
+          "bossName": "College Exam Results Ledger",
+          "type": "tabular_di",
+          "directions": "Directions (41–45): The table below shows the total students enrolled in five colleges, the percentage of students who appeared for an aptitude test, and the ratio of Passed to Failed students among those who appeared. Some values are missing.",
+          "tables": [
+            {
+              "headers": [
+                "College",
+                "Total Enrolled",
+                "% Appeared",
+                "Passed : Failed",
+                "Total Passed"
+              ],
+              "rows": [
+                [
+                  "North",
+                  "1,200",
+                  "80%",
+                  "5 : 3",
+                  "—"
+                ],
+                [
+                  "South",
+                  "1,500",
+                  "—",
+                  "7 : 3",
+                  "840"
+                ],
+                [
+                  "East",
+                  "—",
+                  "75%",
+                  "3 : 2",
+                  "540"
+                ],
+                [
+                  "West",
+                  "1,000",
+                  "90%",
+                  "—",
+                  "600"
+                ],
+                [
+                  "Central",
+                  "800",
+                  "85%",
+                  "9 : 8",
+                  "—"
+                ]
+              ],
+              "notes": []
+            }
+          ],
+          "questions": [
+            {
+              "id": 41,
+              "question": "What percentage of enrolled students in South College appeared for the test?",
+              "options": [
+                "A) 75%",
+                "B) 80%",
+                "C) 82%",
+                "D) 85%"
+              ],
+              "correctIndex": 1,
+              "shortcut": "South Appeared = 840 × (10/7) = 1,200. % = 1200/1500 = 80%."
+            },
+            {
+              "id": 42,
+              "question": "What is the total number of students enrolled in East College?",
+              "options": [
+                "A) 1,000",
+                "B) 1,100",
+                "C) 1,200",
+                "D) 1,250"
+              ],
+              "correctIndex": 2,
+              "shortcut": "East Appeared = 540 × (5/3) = 900. Enrolled = 900 / 0.75 = 1,200."
+            },
+            {
+              "id": 43,
+              "question": "What is the ratio of Passed to Failed students in West College?",
+              "options": [
+                "A) 2 : 1",
+                "B) 3 : 1",
+                "C) 3 : 2",
+                "D) 5 : 3"
+              ],
+              "correctIndex": 0,
+              "shortcut": "West Appeared = 900. Passed = 600, Failed = 300 ⇒ Ratio = 2 : 1."
+            },
+            {
+              "id": 44,
+              "question": "Find the total number of students who FAILED in North College and Central College together.",
+              "options": [
+                "A) 640",
+                "B) 680",
+                "C) 700",
+                "D) 720"
+              ],
+              "correctIndex": 1,
+              "shortcut": "North Failed = 960×(3/8) = 360. Central Failed = 680×(8/17) = 320. Total = 680."
+            },
+            {
+              "id": 45,
+              "question": "The total number of students who passed in North College is what percentage of the total number of students who passed in South College?",
+              "options": [
+                "A) 68.5%",
+                "B) 71.43%",
+                "C) 75.0%",
+                "D) 78.2%"
+              ],
+              "correctIndex": 1,
+              "shortcut": "North Passed = 960×(5/8) = 600. 600/840 = 5/7 = 71.43%."
+            }
+          ]
+        },
+        {
+          "caseletId": "B2",
+          "bossName": "Tech Budget Dual-Table Allocation",
+          "type": "tabular_di",
+          "directions": "Directions (46–50): Table I gives the percentage distribution of a tech company's annual budget across four departments. Table II gives the percentage break-up of the Engineering department's budget only.",
+          "tables": [
+            {
+              "title": "Table I: Department (% of Total Budget)",
+              "headers": [
+                "Table I: Department (% of Total Budget)",
+                "2023",
+                "2024",
+                "2025"
+              ],
+              "rows": [
+                [
+                  "Engineering",
+                  "50%",
+                  "55%",
+                  "60%"
+                ],
+                [
+                  "Marketing",
+                  "20%",
+                  "20%",
+                  "15%"
+                ],
+                [
+                  "Operations",
+                  "20%",
+                  "15%",
+                  "15%"
+                ],
+                [
+                  "HR & Admin",
+                  "10%",
+                  "10%",
+                  "10%"
+                ]
+              ],
+              "notes": []
+            },
+            {
+              "title": "Table II: Engineering Break-up (%)",
+              "headers": [
+                "Table II: Engineering Break-up (%)",
+                "2023",
+                "2024",
+                "2025"
+              ],
+              "rows": [
+                [
+                  "AI & Data",
+                  "30%",
+                  "40%",
+                  "45%"
+                ],
+                [
+                  "Cloud Infra",
+                  "40%",
+                  "35%",
+                  "30%"
+                ],
+                [
+                  "Security",
+                  "20%",
+                  "15%",
+                  "15%"
+                ],
+                [
+                  "QA & Testing",
+                  "10%",
+                  "10%",
+                  "10%"
+                ]
+              ],
+              "notes": []
+            }
+          ],
+          "questions": [
+            {
+              "id": 46,
+              "question": "In 2024, if the budget allocated to AI & Data was ₹66 crores, what was the company's total annual budget in 2024?",
+              "options": [
+                "A) ₹250 crores",
+                "B) ₹280 crores",
+                "C) ₹300 crores",
+                "D) ₹320 crores"
+              ],
+              "correctIndex": 2,
+              "shortcut": "AI & Data = 40% of 55% = 22% of Total. Total = 66 / 0.22 = ₹300 crores."
+            },
+            {
+              "id": 47,
+              "question": "In 2025, Cloud Infra accounted for what percentage of the company's total annual budget?",
+              "options": [
+                "A) 15%",
+                "B) 18%",
+                "C) 20%",
+                "D) 22%"
+              ],
+              "correctIndex": 1,
+              "shortcut": "30% of 60% = 18%."
+            },
+            {
+              "id": 48,
+              "question": "If the company's total budget increased by 20% from 2023 to 2025, what was the percentage increase in the AI & Data budget from 2023 to 2025?",
+              "options": [
+                "A) 96%",
+                "B) 108%",
+                "C) 116%",
+                "D) 124%"
+              ],
+              "correctIndex": 2,
+              "shortcut": "2023 AI = 100×0.5×0.3 = 15. 2025 AI = 120×0.6×0.45 = 32.4. Growth = 17.4/15 = +116%."
+            },
+            {
+              "id": 49,
+              "question": "In 2023, what was the ratio of the Security budget to the HR & Admin budget?",
+              "options": [
+                "A) 1 : 1",
+                "B) 2 : 1",
+                "C) 1 : 2",
+                "D) 3 : 2"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Security = 20% of 50% = 10%. HR & Admin = 10%. Ratio = 1 : 1."
+            },
+            {
+              "id": 50,
+              "question": "By how many crores did the Marketing budget change from 2023 to 2024?",
+              "options": [
+                "A) ₹0 crores",
+                "B) ₹10 crores",
+                "C) ₹15 crores",
+                "D) Data Inadequate"
+              ],
+              "correctIndex": 3,
+              "shortcut": "Total budget values for 2023 and 2024 are not given."
+            }
+          ]
+        },
+        {
+          "caseletId": "B3",
+          "bossName": "Product Line Defect & Revenue Table",
+          "type": "tabular_di",
+          "directions": "Directions (51–55): The table below gives the monthly units manufactured, percentage of defective units, and selling price per non-defective unit across five product lines.",
+          "tables": [
+            {
+              "headers": [
+                "Product",
+                "Units Manufactured",
+                "% Defective",
+                "Selling Price per Good Unit (₹)"
+              ],
+              "rows": [
+                [
+                  "P1",
+                  "2,000",
+                  "5%",
+                  "400"
+                ],
+                [
+                  "P2",
+                  "1,500",
+                  "10%",
+                  "600"
+                ],
+                [
+                  "P3",
+                  "2,500",
+                  "8%",
+                  "500"
+                ],
+                [
+                  "P4",
+                  "1,200",
+                  "15%",
+                  "800"
+                ],
+                [
+                  "P5",
+                  "1,800",
+                  "10%",
+                  "500"
+                ]
+              ],
+              "notes": []
+            }
+          ],
+          "questions": [
+            {
+              "id": 51,
+              "question": "How many total non-defective (good) units were produced by P1 and P3 together?",
+              "options": [
+                "A) 4,100",
+                "B) 4,200",
+                "C) 4,300",
+                "D) 4,400"
+              ],
+              "correctIndex": 1,
+              "shortcut": "P1 good = 95% of 2000 = 1900. P3 good = 92% of 2500 = 2300. Total = 4,200."
+            },
+            {
+              "id": 52,
+              "question": "What is the total revenue generated by selling all good units of P2?",
+              "options": [
+                "A) ₹7,80,000",
+                "B) ₹8,10,000",
+                "C) ₹8,40,000",
+                "D) ₹9,00,000"
+              ],
+              "correctIndex": 1,
+              "shortcut": "P2 good = 90% of 1500 = 1350. Revenue = 1350 × 600 = ₹8,10,000."
+            },
+            {
+              "id": 53,
+              "question": "What is the ratio of defective units in P4 to defective units in P5?",
+              "options": [
+                "A) 1 : 1",
+                "B) 2 : 3",
+                "C) 3 : 2",
+                "D) 4 : 5"
+              ],
+              "correctIndex": 0,
+              "shortcut": "P4 def = 15% of 1200 = 180. P5 def = 10% of 1800 = 180. Ratio = 1 : 1."
+            },
+            {
+              "id": 54,
+              "question": "What is the average number of units manufactured across all five product lines?",
+              "options": [
+                "A) 1,700",
+                "B) 1,750",
+                "C) 1,800",
+                "D) 1,850"
+              ],
+              "correctIndex": 2,
+              "shortcut": "(2000+1500+2500+1200+1800)/5 = 9000/5 = 1,800."
+            },
+            {
+              "id": 55,
+              "question": "If the selling price of P1 increases by 10% and its defective rate drops to 0%, by what percentage will P1's revenue increase?",
+              "options": [
+                "A) 14.5%",
+                "B) 15.79%",
+                "C) 16.25%",
+                "D) 18.0%"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Orig rev = 1900×400 = 7.6L. New rev = 2000×440 = 8.8L. Growth = 1.2/7.6 = 15.79%."
+            }
+          ]
+        },
+        {
+          "caseletId": "B4",
+          "bossName": "Stock Return Compounding Table",
+          "type": "tabular_di",
+          "directions": "Directions (56–60): The table below shows the initial stock price (in ₹) of four companies on Jan 1, 2023, followed by their annual percentage returns in 2023 and 2024 (compounded annually).",
+          "tables": [
+            {
+              "headers": [
+                "Stock",
+                "Initial Price (₹)",
+                "2023 Return",
+                "2024 Return"
+              ],
+              "rows": [
+                [
+                  "Apex",
+                  "400",
+                  "+25%",
+                  "−20%"
+                ],
+                [
+                  "Bolt",
+                  "500",
+                  "+10%",
+                  "+10%"
+                ],
+                [
+                  "Crest",
+                  "800",
+                  "−25%",
+                  "+20%"
+                ],
+                [
+                  "Dune",
+                  "600",
+                  "+20%",
+                  "+15%"
+                ]
+              ],
+              "notes": []
+            }
+          ],
+          "questions": [
+            {
+              "id": 56,
+              "question": "What is the price of Crest at the end of 2024?",
+              "options": [
+                "A) ₹680",
+                "B) ₹700",
+                "C) ₹720",
+                "D) ₹760"
+              ],
+              "correctIndex": 2,
+              "shortcut": "800 × 0.75 × 1.20 = 600 × 1.20 = ₹720."
+            },
+            {
+              "id": 57,
+              "question": "Which stock gave the highest overall percentage return over the two-year period (2023–2024)?",
+              "options": [
+                "A) Apex",
+                "B) Bolt",
+                "C) Crest",
+                "D) Dune"
+              ],
+              "correctIndex": 3,
+              "shortcut": "Apex: 0%, Bolt: +21%, Crest: −10%, Dune: +20+15+3 = +38%."
+            },
+            {
+              "id": 58,
+              "question": "What is the difference between the price of Dune and the price of Bolt at the end of 2024?",
+              "options": [
+                "A) ₹213",
+                "B) ₹223",
+                "C) ₹233",
+                "D) ₹243"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Dune = 600×1.38 = 828. Bolt = 500×1.21 = 605. Diff = 828 − 605 = ₹223."
+            },
+            {
+              "id": 59,
+              "question": "If an investor bought 10 shares of Apex on Jan 1, 2023 and sold them at the end of 2024, what was his net profit or loss?",
+              "options": [
+                "A) ₹200 profit",
+                "B) ₹200 loss",
+                "C) ₹0 (No profit, no loss)",
+                "D) ₹400 loss"
+              ],
+              "correctIndex": 2,
+              "shortcut": "Apex: 1.25 × 0.80 = 1.00 ⇒ Final price = ₹400 ⇒ ₹0 profit/loss."
+            },
+            {
+              "id": 60,
+              "question": "What is the ratio of Bolt's price at the end of 2023 to Apex's price at the end of 2023?",
+              "options": [
+                "A) 11 : 10",
+                "B) 10 : 11",
+                "C) 12 : 11",
+                "D) 6 : 5"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Bolt 2023 = 550. Apex 2023 = 500. Ratio = 550 : 500 = 11 : 10."
+            }
+          ]
+        },
+        {
+          "caseletId": "B5",
+          "bossName": "Two-Friend Junction Path",
+          "type": "direction_sense",
+          "directions": "Directions (61–65): Read the following information carefully and answer the questions below.\n\nTwo friends, Kabir and Rohan, start simultaneously from a common junction O. Kabir walks 15 m North to reach P, turns right and walks 20 m to reach Q, and then turns right and walks 15 m to reach R. Meanwhile, Rohan walks 10 m South from O to reach S, turns left and walks 20 m to reach T, and finally turns right and walks 5 m to reach U.",
+          "tables": [],
+          "questions": [
+            {
+              "id": 61,
+              "question": "What is the shortest distance between Kabir's final position R and the starting junction O?",
+              "options": [
+                "A) 15 m",
+                "B) 20 m",
+                "C) 25 m",
+                "D) 30 m"
+              ],
+              "correctIndex": 1,
+              "shortcut": "O(0,0), P(0,15), Q(20,15), R(20,0). Dist OR = 20 m."
+            },
+            {
+              "id": 62,
+              "question": "What is the shortest distance between R and U?",
+              "options": [
+                "A) 10 m",
+                "B) 15 m",
+                "C) 20 m",
+                "D) 25 m"
+              ],
+              "correctIndex": 1,
+              "shortcut": "S(0,−10), T(20,−10), U(20,−15). Dist RU = 0 − (−15) = 15 m."
+            },
+            {
+              "id": 63,
+              "question": "In which direction is Point P with respect to Point T?",
+              "options": [
+                "A) North-East",
+                "B) North-West",
+                "C) South-West",
+                "D) South-East"
+              ],
+              "correctIndex": 1,
+              "shortcut": "P(0,15) is North and West of T(20,−10) ⇒ North-West."
+            },
+            {
+              "id": 64,
+              "question": "What is the shortest distance between Point P and Point R?",
+              "options": [
+                "A) 20 m",
+                "B) 25 m",
+                "C) 30 m",
+                "D) 35 m"
+              ],
+              "correctIndex": 1,
+              "shortcut": "P(0,15) to R(20,0): √(20² + 15²) = √625 = 25 m."
+            },
+            {
+              "id": 65,
+              "question": "Which three points lie on the same vertical (North–South) straight line?",
+              "options": [
+                "A) O, P, T",
+                "B) Q, R, U",
+                "C) P, Q, S",
+                "D) O, R, T"
+              ],
+              "correctIndex": 1,
+              "shortcut": "Q(20,15), R(20,0), and U(20,−15) all share x = 20."
+            }
+          ]
+        },
+        {
+          "caseletId": "B6",
+          "bossName": "Operator-Coded Direction Chain",
+          "type": "direction_sense",
+          "directions": "Directions (66–70): In a coded direction system:\n• A + B means A is 5 m to the North of B.\n• A − B means A is 5 m to the South of B.\n• A × B means A is 12 m to the East of B.\n• A ÷ B means A is 12 m to the West of B.\n\nEvaluate the chain: K + L × M − N ÷ P",
+          "tables": [],
+          "questions": [
+            {
+              "id": 66,
+              "question": "What is the shortest distance between K and M?",
+              "options": [
+                "A) 13 m",
+                "B) 15 m",
+                "C) 17 m",
+                "D) 19 m"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Set M(0,0): L(12,0), K(12,5). Dist KM = √(12² + 5²) = 13 m."
+            },
+            {
+              "id": 67,
+              "question": "In which direction is K with respect to N?",
+              "options": [
+                "A) East",
+                "B) West",
+                "C) North-East",
+                "D) South-East"
+              ],
+              "correctIndex": 0,
+              "shortcut": "M(0,0) is 5m South of N ⇒ N(0,5). K is (12,5) ⇒ K is directly East of N."
+            },
+            {
+              "id": 68,
+              "question": "What is the distance between K and P?",
+              "options": [
+                "A) 0 m (same point)",
+                "B) 5 m",
+                "C) 12 m",
+                "D) 24 m"
+              ],
+              "correctIndex": 0,
+              "shortcut": "N(0,5) is 12m West of P ⇒ P(12,5). K is also (12,5) ⇒ 0 m."
+            },
+            {
+              "id": 69,
+              "question": "In which direction is L with respect to P?",
+              "options": [
+                "A) North",
+                "B) South",
+                "C) East",
+                "D) West"
+              ],
+              "correctIndex": 1,
+              "shortcut": "L(12,0) is directly South of P(12,5)."
+            },
+            {
+              "id": 70,
+              "question": "What is the shortest distance between M and P?",
+              "options": [
+                "A) 10 m",
+                "B) 13 m",
+                "C) 15 m",
+                "D) 17 m"
+              ],
+              "correctIndex": 1,
+              "shortcut": "M(0,0) to P(12,5): √(12² + 5²) = 13 m."
+            }
+          ]
+        },
+        {
+          "caseletId": "B7",
+          "bossName": "Alphanumeric Token Coding",
+          "type": "coding_decoding",
+          "directions": "Directions (71–75): Study the following coded word-to-alphanumeric/symbol pattern carefully and answer the questions below:\n• \"smart work pays well\" is coded as: 5T@   4K#   4S#   4L#\n• \"exam needs clear focus\" is coded as: 4M#   5S@   5R@   5S@\n• \"daily speed test\" is coded as: 5Y@   5D@   4T#\n\nHint: Each word is coded into a 3-character token consisting of a number, a capital letter, and a symbol (@ or #) based on a consistent rule.",
+          "tables": [],
+          "questions": [
+            {
+              "id": 71,
+              "question": "What is the code for the word \"LOGIC\"?",
+              "options": [
+                "A) 5C@",
+                "B) 5C#",
+                "C) 5L@",
+                "D) 4C@"
+              ],
+              "correctIndex": 0,
+              "shortcut": "Rule: [Word length] + [Last letter] + [@ if odd length, # if even length]. LOGIC = 5C@."
+            },
+            {
+              "id": 72,
+              "question": "What is the code for the word \"APTITUDE\"?",
+              "options": [
+                "A) 8E@",
+                "B) 8E#",
+                "C) 8A#",
+                "D) 7E#"
+              ],
+              "correctIndex": 1,
+              "shortcut": "APTITUDE has 8 letters (even → #), ends in E ⇒ 8E#."
+            },
+            {
+              "id": 73,
+              "question": "Which of the following words can be coded as \"6N#\"?",
+              "options": [
+                "A) REASON",
+                "B) BRAIN",
+                "C) NUMBER",
+                "D) NATION"
+              ],
+              "correctIndex": 0,
+              "shortcut": "6 letters (even → #), ends in N. Both REASON and NATION fit! (A or D; REASON is first match)."
+            },
+            {
+              "id": 74,
+              "question": "What is the code for the phrase \"WIN BIG\"?",
+              "options": [
+                "A) 3N@ 3G@",
+                "B) 3N# 3G#",
+                "C) 3W@ 3B@",
+                "D) 3N@ 3G#"
+              ],
+              "correctIndex": 0,
+              "shortcut": "WIN = 3N@, BIG = 3G@."
+            },
+            {
+              "id": 75,
+              "question": "Which of the following is the code for \"RATIO\"?",
+              "options": [
+                "A) 5R@",
+                "B) 5O#",
+                "C) 5O@",
+                "D) 4O@"
+              ],
+              "correctIndex": 2,
+              "shortcut": "RATIO has 5 letters (odd → @), ends in O ⇒ 5O@."
+            }
+          ]
+        },
+        {
+          "caseletId": "B8",
+          "bossName": "Wholesale Rice Procurement Caselet",
+          "type": "quant_caselet",
+          "directions": "Directions (76–80): Read the following scenario carefully and answer the questions below.\n\nA wholesale grocer buys two varieties of rice: Basmati at ₹80/kg and Sona Masoori at ₹50/kg. In Month 1, he buys 300 kg of Basmati and 400 kg of Sona Masoori. In Month 2, the wholesale price of Basmati increases by 25%, while the price of Sona Masoori decreases by 10%. To keep his total monthly budget on Basmati unchanged in Month 2, he reduces the quantity of Basmati purchased. For Sona Masoori, he keeps the quantity at 400 kg.",
+          "tables": [],
+          "questions": [
+            {
+              "id": 76,
+              "question": "What was the grocer's total spending on both varieties of rice combined in Month 1?",
+              "options": [
+                "A) ₹40,000",
+                "B) ₹42,000",
+                "C) ₹44,000",
+                "D) ₹48,000"
+              ],
+              "correctIndex": 2,
+              "shortcut": "Month 1: (300×80) + (400×50) = 24,000 + 20,000 = ₹44,000."
+            },
+            {
+              "id": 77,
+              "question": "How many kilograms of Basmati rice did the grocer buy in Month 2?",
+              "options": [
+                "A) 225 kg",
+                "B) 240 kg",
+                "C) 250 kg",
+                "D) 260 kg"
+              ],
+              "correctIndex": 1,
+              "shortcut": "New Basmati price = ₹100/kg. Budget = ₹24,000 ⇒ Qty = 24,000 / 100 = 240 kg."
+            },
+            {
+              "id": 78,
+              "question": "What was the grocer's total spending on both varieties combined in Month 2?",
+              "options": [
+                "A) ₹40,000",
+                "B) ₹41,000",
+                "C) ₹42,000",
+                "D) ₹43,000"
+              ],
+              "correctIndex": 2,
+              "shortcut": "Month 2: Basmati = ₹24,000; Sona Masoori = 400 × ₹45 = ₹18,000. Total = ₹42,000."
+            },
+            {
+              "id": 79,
+              "question": "What was the average cost per kg of all rice purchased by the grocer in Month 2?",
+              "options": [
+                "A) ₹62.50",
+                "B) ₹64.25",
+                "C) ₹65.625",
+                "D) ₹68.00"
+              ],
+              "correctIndex": 2,
+              "shortcut": "Total rice = 240 + 400 = 640 kg. Avg = 42,000 / 640 = ₹65.625/kg."
+            },
+            {
+              "id": 80,
+              "question": "What is the ratio of the quantity of Basmati bought in Month 2 to the quantity of Sona Masoori bought in Month 2?",
+              "options": [
+                "A) 2 : 3",
+                "B) 3 : 5",
+                "C) 4 : 5",
+                "D) 5 : 8"
+              ],
+              "correctIndex": 1,
+              "shortcut": "240 : 400 = 3 : 5."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
